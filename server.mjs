@@ -41,5 +41,5 @@ http.createServer((req, res) => {
     fs.createReadStream(filePath).pipe(res);
   });
 }).listen(port, "127.0.0.1", () => {
-  console.log(`Guia Fortaleza rodando em http://127.0.0.1:${port}`);
+  console.log(`Turismundo rodando em http://127.0.0.1:${port}`);
 });

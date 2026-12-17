@@ -1,4 +1,4 @@
-/* Catálogo do Guia Fortaleza — dados coletados na web em dezembro/2026.
+/* Catálogo do Turismundo (Guia Fortaleza) — dados coletados na web em dezembro/2026.
    Fontes citadas no README.md. Valores, horários e notas podem mudar. */
 window.GUIA = {
   destino: {

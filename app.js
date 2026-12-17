@@ -1,4 +1,4 @@
-/* Guia Fortaleza — lógica da página (sem dependências) */
+/* Turismundo — lógica da página (sem dependências) */
 (function () {
   "use strict";
 
