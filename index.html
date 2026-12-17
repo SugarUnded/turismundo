@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Guia Fortaleza — o que fazer, onde comer e ficar no Ceará</title>
+  <meta name="description" content="Guia de viagem de Fortaleza: restaurantes, hospedagem, pontos turísticos e praias próximas em Caucaia, Aquiraz, São Gonçalo do Amarante, Beberibe e Aracati.">
+  <meta name="theme-color" content="#0b3d4a">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+
+  <!-- Portal de entrada: escolha do destino -->
+  <section id="portal" class="portal" aria-labelledby="portal-titulo">
+    <div class="portal-bg" aria-hidden="true"></div>
+
+    <header class="portal-top">
+      <div class="brand brand-light">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M15.5 8.5l-2 5-5 2 2-5 5-2z"/></svg>
+        </span>
+        <span>Guia <strong>Fortaleza</strong></span>
+      </div>
+      <span class="portal-badge">Guia de viagem · Ceará</span>
+    </header>
+
+    <div class="portal-content">
+      <p class="eyebrow">Para onde você vai?</p>
+      <h1 id="portal-titulo" class="portal-title">Escolha o destino e<br>comece pelo que importa.</h1>
+      <p class="portal-sub">Restaurantes, hospedagem, pontos turísticos e praias vizinhas — selecionados para você aproveitar Fortaleza como quem mora aqui.</p>
+
+      <div class="portal-picker" role="group" aria-label="Destinos disponíveis">
+        <button class="destino-card" id="btn-entrar" type="button">
+          <span class="destino-foto" aria-hidden="true"></span>
+          <span class="destino-txt">
+            <span class="destino-regiao">Ceará · Nordeste</span>
+            <strong>Fortaleza</strong>
+            <span class="destino-desc">Gastronomia, cultura, orla urbana e praias a menos de 1h</span>
+          </span>
+          <span class="destino-go" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </span>
+        </button>
+
+        <div class="destino-em-breve" aria-label="Outros destinos em breve">
+          <span>Outros destinos em breve</span>
+          <span class="em-breve-chips">
+            <span>Jericoacoara</span>
+            <span>Canoa Quebrada</span>
+            <span>Lagoinha</span>
+          </span>
+        </div>
+      </div>
+
+      <p class="portal-foot">Sem cadastro por enquanto: escolha o destino e entre direto. · <span id="portal-updated"></span></p>
+    </div>
+  </section>
+
+  <!-- Site do destino -->
+  <div id="site" hidden>
+    <header class="topbar">
+      <div class="topbar-inner">
+        <button class="brand brand-btn" id="btn-home" type="button" aria-label="Voltar à escolha de destino">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M15.5 8.5l-2 5-5 2 2-5 5-2z"/></svg>
+          </span>
+          <span>Guia <strong>Fortaleza</strong></span>
+        </button>
+
+        <span class="dest-chip">
+          <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s7-6.2 7-11a7 7 0 1 0-14 0c0 4.8 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>
+          Fortaleza · CE
+        </span>
+
+        <label class="search">
+          <span class="search-ico" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+          </span>
+          <span class="sr-only">Buscar no guia</span>
+          <input id="busca" type="search" placeholder="Buscar lugar, bairro, praia…" autocomplete="off">
+        </label>
+
+        <button class="btn-ghost" id="btn-trocar" type="button">Trocar destino</button>
+      </div>
+    </header>
+
+    <main id="conteudo">
+      <section class="hero" aria-labelledby="hero-titulo">
+        <div class="hero-inner">
+          <p class="eyebrow eyebrow-light" id="hero-regiao"></p>
+          <h1 id="hero-titulo"></h1>
+          <p class="hero-sub" id="hero-sub"></p>
+          <ul class="hero-stats" id="hero-stats" aria-label="Resumo do guia"></ul>
+        </div>
+      </section>
+
+      <div class="strip">
+        <div class="strip-inner">
+          <div class="tabs" id="tabs" role="group" aria-label="Categorias do guia"></div>
+          <div class="chips" id="chips" hidden></div>
+        </div>
+      </div>
+
+      <section class="catalogo" aria-labelledby="secao-titulo">
+        <div class="catalogo-head">
+          <div>
+            <h2 id="secao-titulo">Destaques</h2>
+            <p id="secao-sub" class="secao-sub"></p>
+          </div>
+          <span class="result-count" id="result-count" aria-live="polite"></span>
+        </div>
+
+        <div class="grid" id="grid"></div>
+
+        <div class="empty" id="vazio" hidden>
+          <p><strong>Nada encontrado por aqui.</strong></p>
+          <p>Tente outro termo ou toque em “Limpar busca”.</p>
+          <button class="btn-solid" id="btn-limpar" type="button">Limpar busca</button>
+        </div>
+
+        <p class="aviso">Valores, horários e notas podem mudar — confirme antes de ir. Links abrem o Google Maps em nova aba.</p>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="footer-inner">
+        <div class="footer-about">
+          <div class="brand brand-light">
+            <span class="brand-mark" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M15.5 8.5l-2 5-5 2 2-5 5-2z"/></svg>
+            </span>
+            <span>Guia <strong>Fortaleza</strong></span>
+          </div>
+          <p>Guia pessoal e não oficial de Fortaleza, Ceará. Feito para planejar: onde comer, onde ficar, o que visitar e para onde ir de bate-volta.</p>
+          <p class="footer-note">Levantamento: <span id="footer-updated"></span> · Fontes dos dados no README.md do projeto.</p>
+        </div>
+
+        <details class="creditos">
+          <summary>Créditos das fotos (Wikimedia Commons)</summary>
+          <ul id="lista-creditos"></ul>
+        </details>
+      </div>
+      <div class="footer-bar">
+        <span>© <span id="ano"></span> Guia Fortaleza · projeto não oficial</span>
+        <span>Dica: use a busca para achar bairro, tipo de cozinha ou praia.</span>
+      </div>
+    </footer>
+  </div>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
