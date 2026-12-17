@@ -39,28 +39,22 @@ node server.mjs
 # abra http://127.0.0.1:8080
 ```
 
-## Publicar no GitHub Pages
+## Publicado no GitHub Pages
 
-Requisitos: conta no GitHub e autenticação nesta máquina (`gh auth login` ou git com token/SSH).
+- **Site:** https://sugarunded.github.io/turismundo/
+- **Repositório:** https://github.com/SugarUnded/turismundo (`main`, raiz)
+- **Deploy:** automático a cada `git push` na `main` (Pages configurado com `source: main /`).
+
+Para atualizar o site:
 
 ```powershell
 cd C:\Users\Admin\Projetos\fortaleza-guia
-git remote add origin https://github.com/<SEU_USUARIO>/fortaleza-guia.git
-git push -u origin main
+git add -A
+git commit -m "Atualiza o guia"
+git push
 ```
 
-Depois, no GitHub: **Settings → Pages → Build and deployment → Deploy from a branch → Branch: `main` / `/ (root)` → Save**.
-
-Em 1–2 minutos o site fica em `https://<SEU_USUARIO>.github.io/fortaleza-guia/`.
-
-Com o GitHub CLI (`gh`) instalado, dá para criar e publicar de uma vez:
-
-```powershell
-gh repo create fortaleza-guia --public --source=. --remote=origin --push
-gh api -X POST repos/<SEU_USUARIO>/fortaleza-guia/pages -F "source[branch]=main" -F "source[path]=/"
-```
-
-O site é 100% estático; `index.html` precisa ficar na raiz do repositório.
+Em ~1 minuto o Pages reconstrói. O site é 100% estático; `index.html` fica na raiz do repositório.
 
 ## Conteúdo
 
