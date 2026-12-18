@@ -1,200 +1,396 @@
 {
-  "porto-dunas": {
-    "file": "File:Porto das Dunas beach 1.jpg",
-    "page": "https://commons.wikimedia.org/wiki/File%3APorto_das_Dunas_beach_1.jpg",
-    "author": "Jorge Andrade from Rio de Janeiro, Brazil",
-    "license": "CC BY 2.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
-    "bytes": 168374,
-    "sourceUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Porto_das_Dunas_beach_1.jpg/1280px-Porto_das_Dunas_beach_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
-  },
-  "praia-fontes": {
-    "file": "File:Praia das Fontes 16.jpg",
-    "page": "https://commons.wikimedia.org/wiki/File%3APraia_das_Fontes_16.jpg",
-    "author": "Jorge Andrade from Rio de Janeiro, Brazil",
-    "license": "CC BY 2.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
-    "bytes": 150266,
-    "sourceUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Praia_das_Fontes_16.jpg/1280px-Praia_das_Fontes_16.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
-  },
-  "dragao-mar": {
-    "file": "File:Centro Dragão do Mar de Arte e Cultura (4).jpg",
-    "page": "https://commons.wikimedia.org/wiki/File%3ACentro_Drag%C3%A3o_do_Mar_de_Arte_e_Cultura_(4).jpg",
-    "author": "Governo Federal Brasileiro",
-    "license": "CC BY-SA 3.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-    "bytes": 546638,
-    "sourceUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Centro_Drag%C3%A3o_do_Mar_de_Arte_e_Cultura_%284%29.jpg/1280px-Centro_Drag%C3%A3o_do_Mar_de_Arte_e_Cultura_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
-  },
-  "taiba": {
-    "file": "File:Praia da Taíba (Ceará).jpg",
-    "page": "https://commons.wikimedia.org/wiki/File%3APraia_da_Ta%C3%ADba_(Cear%C3%A1).jpg",
-    "author": "RSBelo",
-    "license": "CC BY-SA 3.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-    "bytes": 277707,
-    "sourceUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Praia_da_Ta%C3%ADba_%28Cear%C3%A1%29.jpg/1280px-Praia_da_Ta%C3%ADba_%28Cear%C3%A1%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
-  },
-  "casa-jose-alencar": {
-    "file": "File:Casa do José de Alencar 4.jpg",
-    "page": "https://commons.wikimedia.org/wiki/File%3ACasa_do_Jos%C3%A9_de_Alencar_4.jpg",
-    "author": "ErikaMarinho",
-    "license": "CC BY-SA 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-    "bytes": 512284,
-    "sourceUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Casa_do_Jos%C3%A9_de_Alencar_4.jpg/1280px-Casa_do_Jos%C3%A9_de_Alencar_4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
-  },
-  "iguape": {
-    "file": "File:Praia do Iguape 14.jpg",
-    "page": "https://commons.wikimedia.org/wiki/File%3APraia_do_Iguape_14.jpg",
-    "author": "Porto Neto",
-    "license": "CC BY-SA 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-    "bytes": 144566,
-    "sourceUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Praia_do_Iguape_14.jpg/1280px-Praia_do_Iguape_14.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
-  },
-  "morro-branco": {
-    "file": "File:Morro Branco, Beberibe-CE.jpg",
-    "page": "https://commons.wikimedia.org/wiki/File%3AMorro_Branco%2C_Beberibe-CE.jpg",
-    "author": "Ana Paula Hirama",
-    "license": "CC BY-SA 2.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
-    "bytes": 240617,
-    "sourceUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Morro_Branco%2C_Beberibe-CE.jpg/1280px-Morro_Branco%2C_Beberibe-CE.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
-  },
-  "prainha": {
-    "file": "File:Prainha (Aquiraz) 03.jpg",
-    "page": "https://commons.wikimedia.org/wiki/File%3APrainha_(Aquiraz)_03.jpg",
-    "author": "Joelkaula",
-    "license": "CC BY-SA 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-    "bytes": 329388,
-    "sourceUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Prainha_%28Aquiraz%29_03.jpg/1280px-Prainha_%28Aquiraz%29_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
-  },
-  "hero": {
-    "file": "File:Fortaleza, Brazil - Brasil, Ceará (24129217457).jpg",
-    "page": "https://commons.wikimedia.org/wiki/File%3AFortaleza%2C_Brazil_-_Brasil%2C_Cear%C3%A1_(24129217457).jpg",
-    "author": "Jorge Brazilian from Rio de Janeiro, Brazil",
-    "license": "CC BY 2.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
-    "bytes": 329696,
-    "sourceUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Fortaleza%2C_Brazil_-_Brasil%2C_Cear%C3%A1_%2824129217457%29.jpg/1280px-Fortaleza%2C_Brazil_-_Brasil%2C_Cear%C3%A1_%2824129217457%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
-  },
-  "cumbuco": {
-    "file": "File:Praia do cumbuco.jpg",
-    "page": "https://commons.wikimedia.org/wiki/File%3APraia_do_cumbuco.jpg",
-    "author": "Fabiobarros",
-    "license": "CC BY-SA 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-    "bytes": 183993,
-    "sourceUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Praia_do_cumbuco.jpg/1280px-Praia_do_cumbuco.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
-  },
-  "fortaleza-assuncao": {
-    "file": "File:Fortaleza de Nossa Senhora da Assunção Fortaleza 2017-7507.jpg",
-    "page": "https://commons.wikimedia.org/wiki/File%3AFortaleza_de_Nossa_Senhora_da_Assun%C3%A7%C3%A3o_Fortaleza_2017-7507.jpg",
-    "author": "Paul R. Burley",
-    "license": "CC BY-SA 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-    "bytes": 243268,
-    "sourceUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Fortaleza_de_Nossa_Senhora_da_Assun%C3%A7%C3%A3o_Fortaleza_2017-7507.jpg/1280px-Fortaleza_de_Nossa_Senhora_da_Assun%C3%A7%C3%A3o_Fortaleza_2017-7507.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
-  },
-  "theatro-jose-alencar": {
-    "file": "File:Theatro José de Alencar em Fortaleza 03.jpg",
-    "page": "https://commons.wikimedia.org/wiki/File%3ATheatro_Jos%C3%A9_de_Alencar_em_Fortaleza_03.jpg",
-    "author": "GLandovsky",
-    "license": "CC BY-SA 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-    "bytes": 310108,
-    "sourceUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Theatro_Jos%C3%A9_de_Alencar_em_Fortaleza_03.jpg/1280px-Theatro_Jos%C3%A9_de_Alencar_em_Fortaleza_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
-  },
-  "ponte-ingleses": {
-    "file": "File:Ponte dos Ingleses em Fortaleza 08.jpg",
-    "page": "https://commons.wikimedia.org/wiki/File%3APonte_dos_Ingleses_em_Fortaleza_08.jpg",
-    "author": "GLandovsky",
-    "license": "CC BY-SA 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-    "bytes": 184467,
-    "sourceUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Ponte_dos_Ingleses_em_Fortaleza_08.jpg/1280px-Ponte_dos_Ingleses_em_Fortaleza_08.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
-  },
-  "praia-futuro": {
-    "file": "File:Praia do Futuro, Fortaleza, setembro de 2023 (4).jpg",
-    "page": "https://commons.wikimedia.org/wiki/File%3APraia_do_Futuro%2C_Fortaleza%2C_setembro_de_2023_(4).jpg",
-    "author": "Fronteira",
-    "license": "CC BY-SA 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-    "bytes": 179522,
-    "sourceUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Praia_do_Futuro%2C_Fortaleza%2C_setembro_de_2023_%284%29.jpg/1280px-Praia_do_Futuro%2C_Fortaleza%2C_setembro_de_2023_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
-  },
-  "beira-mar": {
-    "file": "File:Avenida Beira Mar, Meireles, Fortaleza, setembro de 2023 (2).jpg",
-    "page": "https://commons.wikimedia.org/wiki/File%3AAvenida_Beira_Mar%2C_Meireles%2C_Fortaleza%2C_setembro_de_2023_(2).jpg",
-    "author": "Fronteira",
-    "license": "CC BY-SA 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-    "bytes": 409370,
-    "sourceUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Avenida_Beira_Mar%2C_Meireles%2C_Fortaleza%2C_setembro_de_2023_%282%29.jpg/1280px-Avenida_Beira_Mar%2C_Meireles%2C_Fortaleza%2C_setembro_de_2023_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
-  },
-  "praia-iracema": {
-    "file": "File:Praia de Iracema em Fortaleza 02.jpg",
-    "page": "https://commons.wikimedia.org/wiki/File%3APraia_de_Iracema_em_Fortaleza_02.jpg",
-    "author": "Keijuu",
-    "license": "CC BY-SA 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-    "bytes": 305694,
-    "sourceUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Praia_de_Iracema_em_Fortaleza_02.jpg/1280px-Praia_de_Iracema_em_Fortaleza_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
-  },
-  "mercado-central": {
-    "file": "File:Mar2024. Mercado Central de Fortaleza, Ceará, Brazil 02.jpg",
-    "page": "https://commons.wikimedia.org/wiki/File%3AMar2024._Mercado_Central_de_Fortaleza%2C_Cear%C3%A1%2C_Brazil_02.jpg",
-    "author": "Ridiculopathy",
-    "license": "CC0",
-    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-    "bytes": 353200,
-    "sourceUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Mar2024._Mercado_Central_de_Fortaleza%2C_Cear%C3%A1%2C_Brazil_02.jpg/1280px-Mar2024._Mercado_Central_de_Fortaleza%2C_Cear%C3%A1%2C_Brazil_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
-  },
-  "catedral": {
-    "file": "File:Mar2024. Catedral Metropolitana de Fortaleza.jpg",
-    "page": "https://commons.wikimedia.org/wiki/File%3AMar2024._Catedral_Metropolitana_de_Fortaleza.jpg",
-    "author": "Ridiculopathy",
-    "license": "CC0",
-    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-    "bytes": 358597,
-    "sourceUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Mar2024._Catedral_Metropolitana_de_Fortaleza.jpg/1280px-Mar2024._Catedral_Metropolitana_de_Fortaleza.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
-  },
-  "canoa-quebrada": {
-    "file": "File:Apr2024. Canoa Quebrada, state of Ceará, Brazil 07.jpg",
-    "page": "https://commons.wikimedia.org/wiki/File%3AApr2024._Canoa_Quebrada%2C_state_of_Cear%C3%A1%2C_Brazil_07.jpg",
-    "author": "Ridiculopathy",
-    "license": "CC0",
-    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-    "bytes": 342357,
-    "sourceUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Apr2024._Canoa_Quebrada%2C_state_of_Cear%C3%A1%2C_Brazil_07.jpg/1280px-Apr2024._Canoa_Quebrada%2C_state_of_Cear%C3%A1%2C_Brazil_07.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
-  },
-  "parque-coco": {
-    "file": "File:Parque Estadual do Cocó Sami Gadelha (02).jpg",
-    "page": "https://commons.wikimedia.org/wiki/File%3AParque_Estadual_do_Coc%C3%B3_Sami_Gadelha_(02).jpg",
-    "author": "SamiGadelha",
-    "license": "CC BY-SA 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-    "bytes": 519809,
-    "sourceUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Parque_Estadual_do_Coc%C3%B3_Sami_Gadelha_%2802%29.jpg/1280px-Parque_Estadual_do_Coc%C3%B3_Sami_Gadelha_%2802%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
-  },
-  "estacao-artes": {
-    "file": "File:Complexo Estação das Artes 41.jpg",
-    "page": "https://commons.wikimedia.org/wiki/File%3AComplexo_Esta%C3%A7%C3%A3o_das_Artes_41.jpg",
-    "author": "Amancio do Compromisso",
-    "license": "CC BY 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
-    "bytes": 120603,
-    "sourceUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Complexo_Esta%C3%A7%C3%A3o_das_Artes_41.jpg/1280px-Complexo_Esta%C3%A7%C3%A3o_das_Artes_41.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
-  },
-  "mercado-pinhoes": {
-    "file": "File:Mercado dos Pinhões, Fortaleza, 26-01-2026 (4).jpg",
-    "page": "https://commons.wikimedia.org/wiki/File%3AMercado_dos_Pinh%C3%B5es%2C_Fortaleza%2C_26-01-2026_(4).jpg",
-    "author": "Jcornelius",
-    "license": "CC BY-SA 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-    "bytes": 312108,
-    "sourceUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Mercado_dos_Pinh%C3%B5es%2C_Fortaleza%2C_26-01-2026_%284%29.jpg/1280px-Mercado_dos_Pinh%C3%B5es%2C_Fortaleza%2C_26-01-2026_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
-  }
+ "porto-dunas": {
+  "file": "File:Porto das Dunas beach 1.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File%3APorto_das_Dunas_beach_1.jpg",
+  "author": "Jorge Andrade from Rio de Janeiro, Brazil",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "bytes": 168374,
+  "sourceUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Porto_das_Dunas_beach_1.jpg/1280px-Porto_das_Dunas_beach_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+ },
+ "praia-fontes": {
+  "file": "File:Praia das Fontes 16.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File%3APraia_das_Fontes_16.jpg",
+  "author": "Jorge Andrade from Rio de Janeiro, Brazil",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "bytes": 150266,
+  "sourceUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Praia_das_Fontes_16.jpg/1280px-Praia_das_Fontes_16.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+ },
+ "dragao-mar": {
+  "file": "File:Centro Dragão do Mar de Arte e Cultura (4).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File%3ACentro_Drag%C3%A3o_do_Mar_de_Arte_e_Cultura_(4).jpg",
+  "author": "Governo Federal Brasileiro",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "bytes": 546638,
+  "sourceUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Centro_Drag%C3%A3o_do_Mar_de_Arte_e_Cultura_%284%29.jpg/1280px-Centro_Drag%C3%A3o_do_Mar_de_Arte_e_Cultura_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+ },
+ "taiba": {
+  "file": "File:Praia da Taíba (Ceará).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File%3APraia_da_Ta%C3%ADba_(Cear%C3%A1).jpg",
+  "author": "RSBelo",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "bytes": 277707,
+  "sourceUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Praia_da_Ta%C3%ADba_%28Cear%C3%A1%29.jpg/1280px-Praia_da_Ta%C3%ADba_%28Cear%C3%A1%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+ },
+ "casa-jose-alencar": {
+  "file": "File:Casa do José de Alencar 4.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File%3ACasa_do_Jos%C3%A9_de_Alencar_4.jpg",
+  "author": "ErikaMarinho",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "bytes": 512284,
+  "sourceUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Casa_do_Jos%C3%A9_de_Alencar_4.jpg/1280px-Casa_do_Jos%C3%A9_de_Alencar_4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+ },
+ "iguape": {
+  "file": "File:Praia do Iguape 14.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File%3APraia_do_Iguape_14.jpg",
+  "author": "Porto Neto",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "bytes": 144566,
+  "sourceUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Praia_do_Iguape_14.jpg/1280px-Praia_do_Iguape_14.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+ },
+ "morro-branco": {
+  "file": "File:Morro Branco, Beberibe-CE.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File%3AMorro_Branco%2C_Beberibe-CE.jpg",
+  "author": "Ana Paula Hirama",
+  "license": "CC BY-SA 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "bytes": 240617,
+  "sourceUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Morro_Branco%2C_Beberibe-CE.jpg/1280px-Morro_Branco%2C_Beberibe-CE.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+ },
+ "prainha": {
+  "file": "File:Prainha (Aquiraz) 03.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File%3APrainha_(Aquiraz)_03.jpg",
+  "author": "Joelkaula",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "bytes": 329388,
+  "sourceUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Prainha_%28Aquiraz%29_03.jpg/1280px-Prainha_%28Aquiraz%29_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+ },
+ "hero": {
+  "file": "File:Fortaleza, Brazil - Brasil, Ceará (24129217457).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File%3AFortaleza%2C_Brazil_-_Brasil%2C_Cear%C3%A1_(24129217457).jpg",
+  "author": "Jorge Brazilian from Rio de Janeiro, Brazil",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "bytes": 329696,
+  "sourceUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Fortaleza%2C_Brazil_-_Brasil%2C_Cear%C3%A1_%2824129217457%29.jpg/1280px-Fortaleza%2C_Brazil_-_Brasil%2C_Cear%C3%A1_%2824129217457%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+ },
+ "cumbuco": {
+  "file": "File:Praia do cumbuco.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File%3APraia_do_cumbuco.jpg",
+  "author": "Fabiobarros",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "bytes": 183993,
+  "sourceUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Praia_do_cumbuco.jpg/1280px-Praia_do_cumbuco.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+ },
+ "fortaleza-assuncao": {
+  "file": "File:Fortaleza de Nossa Senhora da Assunção Fortaleza 2017-7507.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File%3AFortaleza_de_Nossa_Senhora_da_Assun%C3%A7%C3%A3o_Fortaleza_2017-7507.jpg",
+  "author": "Paul R. Burley",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "bytes": 243268,
+  "sourceUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Fortaleza_de_Nossa_Senhora_da_Assun%C3%A7%C3%A3o_Fortaleza_2017-7507.jpg/1280px-Fortaleza_de_Nossa_Senhora_da_Assun%C3%A7%C3%A3o_Fortaleza_2017-7507.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+ },
+ "theatro-jose-alencar": {
+  "file": "File:Theatro José de Alencar em Fortaleza 03.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File%3ATheatro_Jos%C3%A9_de_Alencar_em_Fortaleza_03.jpg",
+  "author": "GLandovsky",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "bytes": 310108,
+  "sourceUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Theatro_Jos%C3%A9_de_Alencar_em_Fortaleza_03.jpg/1280px-Theatro_Jos%C3%A9_de_Alencar_em_Fortaleza_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+ },
+ "ponte-ingleses": {
+  "file": "File:Ponte dos Ingleses em Fortaleza 08.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File%3APonte_dos_Ingleses_em_Fortaleza_08.jpg",
+  "author": "GLandovsky",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "bytes": 184467,
+  "sourceUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Ponte_dos_Ingleses_em_Fortaleza_08.jpg/1280px-Ponte_dos_Ingleses_em_Fortaleza_08.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+ },
+ "praia-futuro": {
+  "file": "File:Praia do Futuro, Fortaleza, setembro de 2023 (4).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File%3APraia_do_Futuro%2C_Fortaleza%2C_setembro_de_2023_(4).jpg",
+  "author": "Fronteira",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "bytes": 179522,
+  "sourceUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Praia_do_Futuro%2C_Fortaleza%2C_setembro_de_2023_%284%29.jpg/1280px-Praia_do_Futuro%2C_Fortaleza%2C_setembro_de_2023_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+ },
+ "beira-mar": {
+  "file": "File:Avenida Beira Mar, Meireles, Fortaleza, setembro de 2023 (2).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File%3AAvenida_Beira_Mar%2C_Meireles%2C_Fortaleza%2C_setembro_de_2023_(2).jpg",
+  "author": "Fronteira",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "bytes": 409370,
+  "sourceUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Avenida_Beira_Mar%2C_Meireles%2C_Fortaleza%2C_setembro_de_2023_%282%29.jpg/1280px-Avenida_Beira_Mar%2C_Meireles%2C_Fortaleza%2C_setembro_de_2023_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+ },
+ "praia-iracema": {
+  "file": "File:Praia de Iracema em Fortaleza 02.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File%3APraia_de_Iracema_em_Fortaleza_02.jpg",
+  "author": "Keijuu",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "bytes": 305694,
+  "sourceUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Praia_de_Iracema_em_Fortaleza_02.jpg/1280px-Praia_de_Iracema_em_Fortaleza_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+ },
+ "mercado-central": {
+  "file": "File:Mar2024. Mercado Central de Fortaleza, Ceará, Brazil 02.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File%3AMar2024._Mercado_Central_de_Fortaleza%2C_Cear%C3%A1%2C_Brazil_02.jpg",
+  "author": "Ridiculopathy",
+  "license": "CC0",
+  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "bytes": 353200,
+  "sourceUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Mar2024._Mercado_Central_de_Fortaleza%2C_Cear%C3%A1%2C_Brazil_02.jpg/1280px-Mar2024._Mercado_Central_de_Fortaleza%2C_Cear%C3%A1%2C_Brazil_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+ },
+ "catedral": {
+  "file": "File:Mar2024. Catedral Metropolitana de Fortaleza.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File%3AMar2024._Catedral_Metropolitana_de_Fortaleza.jpg",
+  "author": "Ridiculopathy",
+  "license": "CC0",
+  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "bytes": 358597,
+  "sourceUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Mar2024._Catedral_Metropolitana_de_Fortaleza.jpg/1280px-Mar2024._Catedral_Metropolitana_de_Fortaleza.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+ },
+ "canoa-quebrada": {
+  "file": "File:Apr2024. Canoa Quebrada, state of Ceará, Brazil 07.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File%3AApr2024._Canoa_Quebrada%2C_state_of_Cear%C3%A1%2C_Brazil_07.jpg",
+  "author": "Ridiculopathy",
+  "license": "CC0",
+  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "bytes": 342357,
+  "sourceUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Apr2024._Canoa_Quebrada%2C_state_of_Cear%C3%A1%2C_Brazil_07.jpg/1280px-Apr2024._Canoa_Quebrada%2C_state_of_Cear%C3%A1%2C_Brazil_07.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+ },
+ "parque-coco": {
+  "file": "File:Parque Estadual do Cocó Sami Gadelha (02).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File%3AParque_Estadual_do_Coc%C3%B3_Sami_Gadelha_(02).jpg",
+  "author": "SamiGadelha",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "bytes": 519809,
+  "sourceUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Parque_Estadual_do_Coc%C3%B3_Sami_Gadelha_%2802%29.jpg/1280px-Parque_Estadual_do_Coc%C3%B3_Sami_Gadelha_%2802%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+ },
+ "estacao-artes": {
+  "file": "File:Complexo Estação das Artes 41.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File%3AComplexo_Esta%C3%A7%C3%A3o_das_Artes_41.jpg",
+  "author": "Amancio do Compromisso",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "bytes": 120603,
+  "sourceUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Complexo_Esta%C3%A7%C3%A3o_das_Artes_41.jpg/1280px-Complexo_Esta%C3%A7%C3%A3o_das_Artes_41.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+ },
+ "mercado-pinhoes": {
+  "file": "File:Mercado dos Pinhões, Fortaleza, 26-01-2026 (4).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File%3AMercado_dos_Pinh%C3%B5es%2C_Fortaleza%2C_26-01-2026_(4).jpg",
+  "author": "Jcornelius",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "bytes": 312108,
+  "sourceUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Mercado_dos_Pinh%C3%B5es%2C_Fortaleza%2C_26-01-2026_%284%29.jpg/1280px-Mercado_dos_Pinh%C3%B5es%2C_Fortaleza%2C_26-01-2026_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+ },
+ "coco-bambu-beira-mar": {
+  "file": "File:Avenida Beira Mar (Fortaleza) 16.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Avenida_Beira_Mar_(Fortaleza)_16.jpg",
+  "author": "Joelkaula",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "bytes": 273864,
+  "sourceUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Avenida_Beira_Mar_%28Fortaleza%29_16.jpg/1280px-Avenida_Beira_Mar_%28Fortaleza%29_16.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "ilustrativa": true
+ },
+ "la-bella-italia": {
+  "file": "File:Fortaleza CE Brasil - Orla - panoramio.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Fortaleza_CE_Brasil_-_Orla_-_panoramio.jpg",
+  "author": "Jorge Colares",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "bytes": 191367,
+  "sourceUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Fortaleza_CE_Brasil_-_Orla_-_panoramio.jpg/1280px-Fortaleza_CE_Brasil_-_Orla_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "ilustrativa": true
+ },
+ "geppos-italiano": {
+  "file": "File:Fortaleza, Brazil - Brasil, Ceará (38106808805).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Fortaleza,_Brazil_-_Brasil,_Cear%C3%A1_(38106808805).jpg",
+  "author": "Jorge Brazilian from Rio de Janeiro, Brazil",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "bytes": 205946,
+  "sourceUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Fortaleza%2C_Brazil_-_Brasil%2C_Cear%C3%A1_%2838106808805%29.jpg/1280px-Fortaleza%2C_Brazil_-_Brasil%2C_Cear%C3%A1_%2838106808805%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "ilustrativa": true
+ },
+ "moleska-gastrobar": {
+  "file": "File:Sir Fisher - Barra Sol, Meireles, Fortaleza, setembro de 2023 (2).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Sir_Fisher_-_Barra_Sol,_Meireles,_Fortaleza,_setembro_de_2023_(2).jpg",
+  "author": "Fronteira",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "bytes": 352893,
+  "sourceUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Sir_Fisher_-_Barra_Sol%2C_Meireles%2C_Fortaleza%2C_setembro_de_2023_%282%29.jpg/1280px-Sir_Fisher_-_Barra_Sol%2C_Meireles%2C_Fortaleza%2C_setembro_de_2023_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "ilustrativa": true
+ },
+ "esttaleiro-parrilla-do-mar": {
+  "file": "File:Mucuripe Port.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Mucuripe_Port.jpg",
+  "author": "Otávio Nogueira",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "bytes": 233302,
+  "sourceUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Mucuripe_Port.jpg/1280px-Mucuripe_Port.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "ilustrativa": true
+ },
+ "vistta-rooftop": {
+  "file": "File:Gramado Parque do Cocó.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Gramado_Parque_do_Coc%C3%B3.jpg",
+  "author": "Ruan moreira",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "bytes": 261571,
+  "sourceUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Gramado_Parque_do_Coc%C3%B3.jpg/1280px-Gramado_Parque_do_Coc%C3%B3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "ilustrativa": true
+ },
+ "balcone": {
+  "file": "File:Avenida Beira Mar (Fortaleza) 07.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Avenida_Beira_Mar_(Fortaleza)_07.jpg",
+  "author": "Joelkaula",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "bytes": 327673,
+  "sourceUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Avenida_Beira_Mar_%28Fortaleza%29_07.jpg/1280px-Avenida_Beira_Mar_%28Fortaleza%29_07.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "ilustrativa": true
+ },
+ "lo-restaurante": {
+  "file": "File:Fortaleza - Praia de Iracema (3150745606).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Fortaleza_-_Praia_de_Iracema_(3150745606).jpg",
+  "author": "Lyssuel Calvet from São Luis, Brasil",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "bytes": 274031,
+  "sourceUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Fortaleza_-_Praia_de_Iracema_%283150745606%29.jpg/1280px-Fortaleza_-_Praia_de_Iracema_%283150745606%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "ilustrativa": true
+ },
+ "hotel-gran-marquise": {
+  "file": "File:Avenida Beira Mar (Fortaleza) 44.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Avenida_Beira_Mar_(Fortaleza)_44.jpg",
+  "author": "Joelkaula",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "bytes": 333524,
+  "sourceUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Avenida_Beira_Mar_%28Fortaleza%29_44.jpg/1280px-Avenida_Beira_Mar_%28Fortaleza%29_44.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+ },
+ "hotel-luzeiros": {
+  "file": "File:Avenida Beira Mar (Fortaleza) 02.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Avenida_Beira_Mar_(Fortaleza)_02.jpg",
+  "author": "Joelkaula",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "bytes": 233992,
+  "sourceUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Avenida_Beira_Mar_%28Fortaleza%29_02.jpg/1280px-Avenida_Beira_Mar_%28Fortaleza%29_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "ilustrativa": true
+ },
+ "praiano-hotel": {
+  "file": "File:Avenida Beira Mar (Fortaleza) 03.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Avenida_Beira_Mar_(Fortaleza)_03.jpg",
+  "author": "Joelkaula",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "bytes": 201886,
+  "sourceUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Avenida_Beira_Mar_%28Fortaleza%29_03.jpg/1280px-Avenida_Beira_Mar_%28Fortaleza%29_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "ilustrativa": true
+ },
+ "seara-praia-hotel": {
+  "file": "File:Avenida Beira Mar (Fortaleza) 20.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Avenida_Beira_Mar_(Fortaleza)_20.jpg",
+  "author": "Joelkaula",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "bytes": 178759,
+  "sourceUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Avenida_Beira_Mar_%28Fortaleza%29_20.jpg/1280px-Avenida_Beira_Mar_%28Fortaleza%29_20.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+ },
+ "hotel-beira-mar": {
+  "file": "File:Avenida Beira Mar (Fortaleza) 01.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Avenida_Beira_Mar_(Fortaleza)_01.jpg",
+  "author": "Joelkaula",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "bytes": 249027,
+  "sourceUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Avenida_Beira_Mar_%28Fortaleza%29_01.jpg/1280px-Avenida_Beira_Mar_%28Fortaleza%29_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "ilustrativa": true
+ },
+ "blue-tree-towers": {
+  "file": "File:Avenida Beira Mar (Fortaleza) 30.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Avenida_Beira_Mar_(Fortaleza)_30.jpg",
+  "author": "Joelkaula",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "bytes": 277922,
+  "sourceUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Avenida_Beira_Mar_%28Fortaleza%29_30.jpg/1280px-Avenida_Beira_Mar_%28Fortaleza%29_30.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "ilustrativa": true
+ },
+ "mareiro-hotel": {
+  "file": "File:Avenida Beira Mar (Fortaleza) 17.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Avenida_Beira_Mar_(Fortaleza)_17.jpg",
+  "author": "Joelkaula",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "bytes": 294986,
+  "sourceUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Avenida_Beira_Mar_%28Fortaleza%29_17.jpg/1280px-Avenida_Beira_Mar_%28Fortaleza%29_17.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "ilustrativa": true
+ },
+ "bourbon-fortaleza": {
+  "file": "File:Avenida Beira Mar (Fortaleza) 21.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Avenida_Beira_Mar_(Fortaleza)_21.jpg",
+  "author": "Joelkaula",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "bytes": 191943,
+  "sourceUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Avenida_Beira_Mar_%28Fortaleza%29_21.jpg/1280px-Avenida_Beira_Mar_%28Fortaleza%29_21.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "ilustrativa": true
+ },
+ "iate-plaza-hotel": {
+  "file": "File:Praia do Mucuripe 25.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Praia_do_Mucuripe_25.jpg",
+  "author": "Joelkaula",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "bytes": 198227,
+  "sourceUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Praia_do_Mucuripe_25.jpg/1280px-Praia_do_Mucuripe_25.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+ },
+ "oasis-atlantico-imperial": {
+  "file": "File:Avenida Beira Mar (Fortaleza) 49.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Avenida_Beira_Mar_(Fortaleza)_49.jpg",
+  "author": "Joelkaula",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "bytes": 325394,
+  "sourceUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Avenida_Beira_Mar_%28Fortaleza%29_49.jpg/1280px-Avenida_Beira_Mar_%28Fortaleza%29_49.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "ilustrativa": true
+ },
+ "museu-fundacao-edson-queiroz": {
+  "file": "File:UNIFOR 04.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:UNIFOR_04.jpg",
+  "author": "Joelkaula",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "bytes": 393162,
+  "sourceUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/UNIFOR_04.jpg/1280px-UNIFOR_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "ilustrativa": true
+ },
+ "floresta-do-curio": {
+  "file": "File:Parque Natural Municipal do Curió Claudia Maria Xavier Faria (06).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Parque_Natural_Municipal_do_Curi%C3%B3_Claudia_Maria_Xavier_Faria_(06).jpg",
+  "author": "Claudia Maria Xavier Faria",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "bytes": 458400,
+  "sourceUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Parque_Natural_Municipal_do_Curi%C3%B3_Claudia_Maria_Xavier_Faria_%2806%29.jpg/1280px-Parque_Natural_Municipal_do_Curi%C3%B3_Claudia_Maria_Xavier_Faria_%2806%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+ }
 }

@@ -5,7 +5,7 @@ Site estático (HTML + CSS + JavaScript puro, sem build e sem dependências) com
 - **Portal de entrada** com escolha do destino (Fortaleza). Sem cadastro/login por enquanto — decisão registrada.
 - **Destaques** (seleção curada), **Restaurantes**, **Hospedagem**, **Pontos turísticos** (com filtro *Mais visitados* × *Pouco visitados*) e **Praias próximas** (litoral oeste/leste, com distância aproximada).
 - **Busca** global por nome, bairro, tipo de cozinha, praia etc.
-- Cards com descrição, dica, tags, nota (quando verificada) e link para o **Google Maps**.
+- Cards com foto, descrição, dica, tags, nota (quando verificada) e link para o **Google Maps**. Quando não há foto livre do estabelecimento, o card usa foto real da região (avenida, bairro, praia) marcada com o selo **Foto ilustrativa** — e o crédito também indica isso.
 - Layout responsivo (mobile-first) e sem requisições externas em tempo de execução: as fotos ficam em `assets/img/`.
 
 > Guia pessoal e **não oficial**. Dados coletados na web em **dezembro/2026**; valores, horários e notas podem mudar — confirme antes de ir.
@@ -19,7 +19,7 @@ fortaleza-guia/
 ├─ app.js            # rotas por hash (#/fortaleza), abas, busca, render dos cards
 ├─ data.js           # catálogo: 41 lugares + créditos das fotos
 ├─ assets/
-│  ├─ img/           # 22 fotos baixadas do Wikimedia Commons
+│  ├─ img/           # 42 fotos baixadas do Wikimedia Commons (41 lugares + hero)
 │  └─ credits.json   # metadados de autoria/licença das fotos
 ├─ CREDITS.md        # tabela de créditos das imagens
 ├─ server.mjs        # servidor local mínimo (Node, sem dependências)
@@ -78,11 +78,11 @@ Em ~1 minuto o Pages reconstrói. O site é 100% estático; `index.html` fica na
 - Accor Limitless — restaurantes de Fortaleza: https://all.accor.com/a/pt-br/limitless/thematics/food-drink/os-melhores-restaurantes-de-fortaleza--onde-comer-bem.html
 - Grupo Dicas — hospedagens de luxo (Seara Praia): https://grupodicas.com/hospedagens-de-luxo-em-fortaleza
 
-Fotos: Wikimedia Commons, com autoria e licença listadas em `CREDITS.md` e no rodapé do site.
+Fotos: Wikimedia Commons, com autoria e licença listadas em `CREDITS.md` e no rodapé do site. Das 41 fotos de lugares, 25 mostram o próprio lugar e 16 são **ilustrativas** (imagem real da região onde o lugar fica, sem ser o estabelecimento em si) — marcadas no card e nos créditos.
 
 ## Decisões já tomadas
 
 - Destino único por enquanto: **Fortaleza/CE** (portal já preparado para outros destinos, marcados como "em breve").
 - **Sem login/cadastro** nesta versão (site estático). Se um dia precisar de cadastro real, o caminho é um backend grátis (Supabase/Firebase) ou remover a exigência de login.
 - **GitHub Pages** como hospedagem (site estático, gratuito).
-- Próximos passos possíveis: mapa interativo, favoritos (localStorage), fotos próprias/licenciadas para restaurantes e hotéis, mais destinos e cadastro real.
+- Próximos passos possíveis: mapa interativo, favoritos (localStorage), fotos próprias dos estabelecimentos (hoje 16 usam foto ilustrativa da região), mais destinos e cadastro real.

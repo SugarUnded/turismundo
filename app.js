@@ -100,7 +100,7 @@
     $("#lista-creditos").innerHTML = creds.map(function (c) {
       var nome = String(c.file || "").replace(/^File:/, "");
       return '<li><a href="' + escapeHtml(c.page) + '" target="_blank" rel="noopener noreferrer">' + escapeHtml(nome) + "</a> — " +
-        escapeHtml(c.author) + " · " + escapeHtml(c.license) + "</li>";
+        escapeHtml(c.author) + " · " + escapeHtml(c.license) + (c.ilustrativa ? " · ilustrativa" : "") + "</li>";
     }).join("");
   }
 
@@ -158,7 +158,11 @@
       : "";
     var media;
     if (p.img) {
-      media = '<div class="card-media"><img src="' + escapeHtml(p.img) + '" alt="' + escapeHtml(p.nome) + '" loading="lazy">' + selo + "</div>";
+      var alt = p.imgIlustrativa ? "Foto ilustrativa da região — " + p.nome : p.nome;
+      var ilustrativa = p.imgIlustrativa
+        ? '<span class="foto-ilustrativa" title="Imagem da região ou de referência; não mostra o estabelecimento">Foto ilustrativa</span>'
+        : "";
+      media = '<div class="card-media"><img src="' + escapeHtml(p.img) + '" alt="' + escapeHtml(alt) + '" loading="lazy" decoding="async">' + ilustrativa + selo + "</div>";
     } else {
       var initial = String(p.nome || "?").trim().charAt(0).toUpperCase();
       media = '<div class="card-media no-img cat-' + escapeHtml(p.cat) + '">' +
